@@ -1,7 +1,7 @@
 # CloudSweep
 
 [![PyPI version](https://img.shields.io/pypi/v/cloudsweep)](https://pypi.org/project/cloudsweep/)
-[![Python 3.11+](https://img.shields.io/pypi/pyversions/cloudsweep)](https://pypi.org/project/cloudsweep/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/cloudsweep/)
 
 Fast, strictly read-only AWS waste auditor CLI and MCP server. Find zombie cloud spend across regions in seconds—from your terminal or directly inside Claude Desktop, Cursor, or Gemini CLI.
 
