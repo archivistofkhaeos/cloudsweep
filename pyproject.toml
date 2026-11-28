@@ -1,0 +1,31 @@
+[project]
+name = "cloudsweep"
+version = "0.1.1"
+description = "Fast, strictly read-only AWS waste auditor CLI and MCP server."
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["aws", "finops", "cloud-cost", "cli", "mcp", "devops"]
+dependencies = [
+    "boto3>=1.44.9",
+    "fastmcp>=4.2.4",
+    "httpx>=0.28.1",
+    "pydantic>=2.14.4",
+    "rich>=15.0.0",
+    "typer>=0.29.2",
+]
+
+[project.urls]
+"CloudSweep Pro" = "https://buy.polar.sh/polar_cl_BnHKRuw1KemJO7NX0p3720fvxZDfjVdjgd4pi3HygFk"
+
+[project.scripts]
+cloudsweep = "cloudsweep.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "moto[cloudwatch,ec2,logs]>=5.2.5",
+    "pytest>=9.2.0",
+]
